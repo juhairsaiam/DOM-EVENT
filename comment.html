@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .comment{
+            background-color: rgb(131, 175, 214);
+            padding: 10px;
+            margin: 5px;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body >
+    <h1> This is the Heading of the page </h1>
+    <div id="commentsArea">
+        <p id="comment">Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate odit magni aut consequatur placeat vero in ipsa dolor aliquam dolorum! Aliquam, obcaecati quo! Similique rerum architecto quaerat mollitia, quasi autem.
+    </p>
+    </div>
+     
+
+    <textarea id="text-comment-box" placeholder="input your text here" name="" id="" cols="60" rows="5"></textarea>
+    <br>
+    <button id="comment-submit">Submit</button>
+
+    <script>
+        document.getElementById('comment-submit')
+        .addEventListener('click' , function(){
+            // console.log('working')
+            const writtenText = document.getElementById('text-comment-box');
+            const writtenTextValue = writtenText.value;
+            if(!writtenTextValue){
+                alert("Please add a comment first")
+                return;
+            }
+
+            const comBox = document.createElement('p');
+            comBox.classList.add('comment')
+            
+            comBox.innerText = writtenTextValue;
+            document.getElementById('commentsArea').appendChild(comBox);
+            writtenText.value = '';
+        })
+    </script>
+</body>
+</html>

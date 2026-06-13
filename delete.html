@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete</title>
+</head>
+<body>
+    <div>
+        <p id="hide">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Esse, rem?</p>
+        <input id="input" placeholder="Type delete" type="text">
+        <button id="delete-btn"> delete</button>
+    </div>
+
+    <script>
+        document.getElementById('delete-btn')
+        .addEventListener('click', function(){
+            const typing = document.getElementById('input');
+        if( typing.value === 'delete'){
+           document.getElementById('hide').style.display = 'none';
+        }
+        else{
+            console.log('type delete');
+        }
+        typing.value = '';
+        })
+
+    </script>
+</body>
+</html>

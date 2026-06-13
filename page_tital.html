@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="page-tital"> Page tital</h1>
+    <button id="tital-change-btn"> Other Tital</button>
+
+    <script>
+        document.getElementById('tital-change-btn')
+        .addEventListener( 'click' , function(){
+           const PageTitalElement = document.getElementById('page-tital');
+
+            console.log(PageTitalElement);
+            PageTitalElement.innerText = 'Other page tital'
+        })
+    </script>
+</body>
+</html>
